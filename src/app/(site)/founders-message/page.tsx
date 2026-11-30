@@ -14,7 +14,11 @@ export const metadata: Metadata = {
 function BackToFounder({ className = "" }: { className?: string }) {
   return (
     <p className={className}>
-      <Link href={founderHref} className="link inline-flex min-h-11 items-center gap-2 font-medium">
+      {/* The pseudo-element gives the link a 44px tap area without moving its underline away from the words. */}
+      <Link
+        href={founderHref}
+        className="link relative inline-flex items-center gap-2 font-medium after:absolute after:inset-x-0 after:-inset-y-2 after:content-['']"
+      >
         <ArrowLeft aria-hidden="true" className="size-4" strokeWidth={2} /> {founderProfile.heading}
       </Link>
     </p>

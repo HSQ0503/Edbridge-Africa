@@ -4,10 +4,11 @@ import { KenteFold } from "./kente-fold";
 import { PullQuote } from "./pull-quote";
 
 // The founder's name and title beside his words, like a letterhead. A folded kente swatch holds the portrait's
-// place until one is set in the content file, so the column reads as finished either way.
+// place until one is set in the content file, so the column reads as finished either way. It sticks a little
+// below the header, or the fold would touch it.
 export function FounderIdentity({ children }: { children?: React.ReactNode }) {
   return (
-    <div className="lg:sticky lg:top-28 lg:self-start">
+    <div className="lg:sticky lg:top-36 lg:self-start">
       {founder.portrait ? (
         <div className="relative mb-6 aspect-[4/5] w-full max-w-xs overflow-hidden rounded-2xl bg-brand-tint">
           <Image

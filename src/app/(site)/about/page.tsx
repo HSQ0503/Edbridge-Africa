@@ -77,7 +77,7 @@ export default function AboutPage() {
               <FounderBlocks blocks={founderProfile.blocks} />
             </div>
             <ButtonLink href={founderMessageHref} className="mt-8">
-              Read the full message from our founder
+              Read our founder&apos;s full message
             </ButtonLink>
           </div>
         </div>
