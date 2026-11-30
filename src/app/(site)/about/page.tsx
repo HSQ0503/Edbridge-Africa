@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow } from "@/components/arrow";
 import { ButtonLink } from "@/components/button-link";
+import { FounderBlocks, FounderIdentity } from "@/components/founder";
 import { DraftNotice } from "@/components/notice";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { SceneSplit } from "@/components/scene-split";
+import { founderMessageHref, founderProfile } from "@/content/founder";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -67,7 +69,21 @@ export default function AboutPage() {
         </SceneSplit>
       </Section>
 
-      <Section id="who-we-serve" tone="sand" title="Who we serve">
+      <Section id="founder" tone="sand" title={founderProfile.heading}>
+        <div className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+          <FounderIdentity />
+          <div>
+            <div className="prose">
+              <FounderBlocks blocks={founderProfile.blocks} />
+            </div>
+            <ButtonLink href={founderMessageHref} className="mt-8">
+              Read the full message from our founder
+            </ButtonLink>
+          </div>
+        </div>
+      </Section>
+
+      <Section id="who-we-serve" title="Who we serve">
         <SceneSplit scene="converge" side="left">
           <p className="max-w-2xl text-lg text-muted">
             We are particularly committed to reaching children who are out of school, those at risk of dropping out,
@@ -83,7 +99,7 @@ export default function AboutPage() {
         </SceneSplit>
       </Section>
 
-      <Section id="where-we-work" title="Where we work">
+      <Section id="where-we-work" tone="sand" title="Where we work">
         <div className="max-w-3xl space-y-6">
           <p>
             We work with communities, schools and local partners in [regions and districts to be confirmed]. A map of
@@ -95,7 +111,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section id="approach" tone="sand" title="Our approach">
+      <Section id="approach" title="Our approach">
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {approach.map((item) => (
             <li key={item.title} className="border-line sm:border-t sm:pt-6">

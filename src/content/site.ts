@@ -18,6 +18,7 @@ export const mainNav: NavItem[] = [
     links: [
       { label: "About us", href: "/about", description: "Who we are and who we serve" },
       { label: "Our founder's story", href: "/our-story", description: "The journey that inspired EdBridge" },
+      { label: "A message from our founder", href: "/founders-message", description: "A personal letter from Sampson Kuzorli" },
       { label: "Mission, vision & values", href: "/mission", description: "What we believe and work towards" },
       { label: "Board & leadership", href: "/leadership", description: "The people who govern and lead us" },
     ],
@@ -52,6 +53,7 @@ export const footerNav: NavGroup[] = [
     links: [
       { label: "About us", href: "/about" },
       { label: "Our story", href: "/our-story" },
+      { label: "Founder's message", href: "/founders-message" },
       { label: "Mission & values", href: "/mission" },
       { label: "Board & leadership", href: "/leadership" },
       { label: "News, Events & Publications", href: "/news" },

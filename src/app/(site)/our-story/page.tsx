@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Arrow } from "@/components/arrow";
 import { ButtonLink } from "@/components/button-link";
 import { PageHeader } from "@/components/page-header";
+import { PullQuote } from "@/components/pull-quote";
 import { Section } from "@/components/section";
 import { SceneSplit } from "@/components/scene-split";
 import { getProgram, programHref, programNumber, programs } from "@/content/programs";
@@ -34,14 +35,6 @@ function Chapter({ title, children }: ChapterProps) {
       <h2 className="text-3xl sm:text-4xl lg:sticky lg:top-28 lg:self-start">{title}</h2>
       <div className="prose">{children}</div>
     </div>
-  );
-}
-
-function PullQuote({ children }: { children: React.ReactNode }) {
-  return (
-    <blockquote className="my-10 border-l-2 border-accent pl-5 text-2xl leading-snug tracking-[-0.02em] sm:text-3xl">
-      {children}
-    </blockquote>
   );
 }
 
