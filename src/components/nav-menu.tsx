@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { isNavGroup, type NavGroup, type NavItem, type NavLink } from "@/content/site";
+import { SearchForm } from "./search-form";
 
 function idFor(label: string) {
   return `nav-${label.toLowerCase().replace(/[^a-z]+/g, "-")}`;
@@ -81,7 +82,7 @@ export function NavMenu({ items }: { items: NavItem[] }) {
               <li key={item.href}>
                 <Link
                   {...linkProps(item)}
-                  className="inline-flex min-h-11 items-center whitespace-nowrap px-3 font-medium text-ink no-underline"
+                  className="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 font-medium text-ink no-underline"
                 >
                   <span className="nav-link">{item.label}</span>
                 </Link>
@@ -99,7 +100,7 @@ export function NavMenu({ items }: { items: NavItem[] }) {
                 aria-expanded={expanded}
                 aria-controls={id}
                 onClick={() => setOpenGroup(expanded ? null : item.label)}
-                className="inline-flex min-h-11 cursor-pointer items-center gap-1 whitespace-nowrap px-3 font-medium text-ink"
+                className="inline-flex min-h-11 cursor-pointer items-center gap-1 whitespace-nowrap px-2.5 font-medium text-ink"
               >
                 <span className="nav-link">{item.label}</span>
                 <ChevronDown
@@ -148,6 +149,9 @@ export function NavMenu({ items }: { items: NavItem[] }) {
         hidden={!mobileOpen}
         className="absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-8rem)] overflow-y-auto border-b border-line bg-surface shadow-[0_12px_32px_rgb(26_26_23/0.12)] xl:hidden"
       >
+        <div className="mx-auto max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
+          <SearchForm id="menu-search" onSubmit={closeAll} />
+        </div>
         <ul className="mx-auto max-w-6xl divide-y divide-line px-4 py-2 sm:px-6 lg:px-8">
           {items.map((item) => {
             if (!isNavGroup(item)) {
