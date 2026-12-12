@@ -21,6 +21,7 @@ export const mainNav: NavItem[] = [
       { label: "A message from our founder", href: "/founders-message", description: "A letter from Sampson Kuzorli" },
       { label: "Mission, vision & values", href: "/mission", description: "What we believe and work towards" },
       { label: "Board & leadership", href: "/leadership", description: "The people who govern and lead us" },
+      { label: "FAQs", href: "/faq", description: "Answers to common questions" },
     ],
   },
   {
@@ -56,6 +57,7 @@ export const footerNav: NavGroup[] = [
       { label: "Founder's message", href: "/founders-message" },
       { label: "Mission & values", href: "/mission" },
       { label: "Board & leadership", href: "/leadership" },
+      { label: "FAQs", href: "/faq" },
       { label: "News, Events & Publications", href: "/news" },
     ],
   },

@@ -16,6 +16,7 @@ const popularPages = [
   { label: "Campaigns & initiatives", href: "/campaigns" },
   { label: "Donate or sponsor a child", href: "/donate" },
   { label: "Volunteer", href: "/volunteer" },
+  { label: "Frequently asked questions", href: "/faq" },
   { label: "Contact us", href: "/contact" },
 ];
 

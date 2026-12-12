@@ -12,6 +12,7 @@ const staticRoutes = [
   "/founders-message",
   "/mission",
   "/leadership",
+  "/faq",
   "/programs",
   "/campaigns",
   "/disability-inclusion",

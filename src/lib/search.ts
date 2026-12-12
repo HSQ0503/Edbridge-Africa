@@ -9,6 +9,7 @@ export type SearchGroup =
   | "Partnerships & grants"
   | "News & events"
   | "Publications"
+  | "Frequently asked questions"
   | "Help & policies";
 
 export type SearchEntry = {

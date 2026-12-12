@@ -123,6 +123,13 @@ export const searchPages: SearchEntry[] = [
     keywords: "updates announcements annual reports resources",
   },
   {
+    href: "/faq",
+    title: "Frequently asked questions",
+    summary: "Answers to common questions about our mission, programs, registration, donations, volunteering, partnerships, safeguarding and disability inclusion.",
+    group: "Frequently asked questions",
+    keywords: "faq faqs questions answers help",
+  },
+  {
     href: "/contact",
     title: "Contact us",
     summary: "How to contact EdBridge Africa by phone, WhatsApp, email or in person.",

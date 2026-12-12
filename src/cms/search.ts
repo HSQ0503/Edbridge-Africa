@@ -1,5 +1,6 @@
 import { convertLexicalToPlaintext } from "@payloadcms/richtext-lexical/plaintext";
 import { allCampaigns, campaignHref, type Campaign } from "@/content/campaigns";
+import { faqCategories, faqHref } from "@/content/faq";
 import { founderHref, founderMessage, founderMessageHref, founderProfile, type FounderBlock } from "@/content/founder";
 import { programHref, programs } from "@/content/programs";
 import { searchPages } from "@/content/search-pages";
@@ -23,6 +24,12 @@ const richText = (data: News["body"]) => (data ? convertLexicalToPlaintext({ dat
 const founderText = (blocks: FounderBlock[]) => blocks.map((block) => block.text);
 
 const campaignText = ({ tagline, facts, sections, closing }: Campaign) => pageText([tagline, facts, sections, closing]);
+
+// Results show the start of an answer. A match further in still counts, and the result then shows that passage.
+function opening(text: string, words = 30) {
+  const all = text.split(" ");
+  return all.length > words ? `${all.slice(0, words).join(" ")} …` : text;
+}
 
 const contentEntries: SearchEntry[] = [
   {
@@ -60,6 +67,17 @@ const contentEntries: SearchEntry[] = [
     group: "Projects & impact",
     body: pageText([story.title, story.parts]),
   })),
+  // Each question is its own result, linking straight to its answer on the FAQ page.
+  ...faqCategories.flatMap((category) =>
+    category.questions.map((question): SearchEntry => ({
+      href: faqHref(question),
+      title: question.question,
+      summary: opening(question.answer),
+      group: "Frequently asked questions",
+      keywords: category.title,
+      body: [question.answer, ...(question.list ?? [])],
+    })),
+  ),
 ];
 
 // Built only from what the public pages show: fixed page copy and the CMS queries that return published content.
