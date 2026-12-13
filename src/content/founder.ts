@@ -1,7 +1,7 @@
-// The founder's profile and letter, word for word from Sampson Kuzorli's document "Meet Our Founder & Message
-// from the Founder" (received November 2026). His notes to the web developer are followed here, not published.
+// The founder's profile and letter, word for word from Sampson Kuzorli. The letter comes from his document "Meet Our
+// Founder & Message from the Founder" (November 2026); the profile was replaced with his text of 12 December 2026.
 
-export type FounderBlock = { type: "paragraph" | "emphasis"; text: string };
+export type FounderBlock = { type: "paragraph" | "emphasis" | "heading"; text: string };
 
 export type FounderPortrait = { src: string; alt: string };
 
@@ -18,19 +18,33 @@ export const founder: Founder = {
 export const founderHref = "/about#founder";
 export const founderMessageHref = "/founders-message";
 
-// Paragraphs he set in bold are marked "emphasis" and shown as pull quotes, in their place in the text.
-export const founderProfile: { heading: string; blocks: FounderBlock[] } = {
+// Sampson's replacement "Meet Our Founder" text (email of 12 December 2026), word for word. His sub-headings are
+// "heading" blocks (trailing colons dropped) and his quoted lines are "emphasis" blocks, shown as pull quotes.
+export const founderProfile: { heading: string; tagline: string; blocks: FounderBlock[] } = {
   heading: "Meet Our Founder",
+  tagline: "Championing Education. Advancing Inclusion. Empowering Communities. Transforming Futures.",
   blocks: [
-    { type: "paragraph", text: "Behind every meaningful initiative is a story, a vision, and a commitment to creating change. The story of EdBridge Africa is rooted in personal experiences, the recognition of educational inequalities, and a firm belief that every individual deserves an opportunity to learn, grow, and fulfil their potential." },
-    { type: "paragraph", text: "Growing up, Sampson Kuzorli experienced firsthand some of the challenges that prevent children and young people from accessing education. Following the loss of his father, his education was interrupted, and he spent four years out of school. Coming from a family facing significant financial challenges, continuing his education was never guaranteed. At one point, even the basic necessities required to attend school became difficult to afford. He remembers repairing and wearing a discarded pair of shoes simply to be able to attend school." },
-    { type: "paragraph", text: "Through determination, perseverance, and educational scholarship opportunities, including support from the Japanese Government and a performance-based scholarship from the Government of Ghana, he was able to continue his education." },
-    { type: "paragraph", text: "These experiences shaped his understanding of the transformative power of education and the devastating consequences of educational exclusion." },
-    { type: "paragraph", text: "His encounters with children in communities who were unable to attend school, alongside his growing awareness of the barriers faced by young people and individuals with disabilities, strengthened his conviction that access to education should never be determined by poverty, disability, or social circumstances." },
-    { type: "paragraph", text: "This conviction inspired the establishment of EdBridge Africa, an emerging organization committed to bridging educational inequalities and expanding opportunities for vulnerable children, young people, and individuals with disabilities across Africa." },
-    { type: "paragraph", text: "Under his leadership, EdBridge Africa is working towards a future where education is inclusive, accessible, and responsive to the needs of underserved communities. Through education access initiatives, digital learning opportunities, disability inclusion, skills development, and community partnerships, the organization seeks to create pathways towards independence, dignity, and sustainable development." },
-    { type: "emphasis", text: "His guiding belief is simple: Every individual deserves the opportunity to learn, the chance to develop their abilities, and the support needed to build a better future." },
-    { type: "paragraph", text: "For Sampson, EdBridge Africa is more than an organization. It is a commitment to ensuring that the barriers he once experienced do not become permanent barriers to someone else's future." },
+    { type: "emphasis", text: "“I envision an Africa where no child’s dreams are sacrificed to poverty, no person’s abilities are diminished by disability, and no young person’s future is limited by a lack of opportunity.”" },
+    { type: "heading", text: "About the Founder" },
+    { type: "paragraph", text: "Sampson Kuzorli is an education advocate, disability advocate, youth advocate, social-impact leader and community development advocate committed to advancing educational equity, social inclusion and sustainable development across Africa." },
+    { type: "paragraph", text: "Driven by a profound belief that every individual deserves the opportunity to learn, grow and fulfil their potential, he founded EdBridge Africa to address educational inequalities and expand opportunities for vulnerable children, young people and individuals with disabilities." },
+    { type: "paragraph", text: "His commitment to education and academic excellence has been strengthened by educational opportunities, including a scholarship from the Government of Japan and a performance-based scholarship from the Government of Ghana. These experiences reinforced his conviction that education is one of the most powerful instruments for individual empowerment, social transformation and national development." },
+    { type: "paragraph", text: "Through his leadership, Sampson is working to develop EdBridge Africa into a credible, inclusive and sustainable institution advancing educational access, digital and STEM education, youth empowerment, disability inclusion, skills development and community transformation." },
+    { type: "heading", text: "Championing Inclusion and Human Dignity" },
+    { type: "paragraph", text: "Sampson believes that genuine development cannot be achieved while individuals and communities remain excluded from opportunities." },
+    { type: "paragraph", text: "He is particularly passionate about ensuring that children, young people and individuals with disabilities are not merely included in development conversations but are empowered to participate, lead and shape their own futures." },
+    { type: "paragraph", text: "His philosophy recognizes that Africa’s progress depends on investing in its people, removing barriers to opportunity and creating systems in which everyone’s abilities and contributions are valued." },
+    { type: "emphasis", text: "“Africa’s greatest resource is not beneath its soil; it is within its people. When we invest in our children, empower our young people and include those too often overlooked, we invest in the future of an entire continent.”" },
+    { type: "heading", text: "Leadership Philosophy and Lasting Impact" },
+    { type: "paragraph", text: "Sampson’s leadership philosophy is grounded in integrity, inclusion, accountability, collaboration, innovation and sustainability." },
+    { type: "paragraph", text: "He believes meaningful social change requires more than good intentions; it requires strong institutions, responsible leadership, strategic partnerships and measurable impact." },
+    { type: "paragraph", text: "His ambition extends beyond establishing an organization. He is committed to building EdBridge Africa into an institution with the governance, leadership, partnerships and operational capacity to deliver meaningful change across generations." },
+    { type: "emphasis", text: "“I do not aspire merely to build an organization; I aspire to help build an institution that outlives its founders, transforms communities and creates opportunities for generations yet unborn.”" },
+    { type: "heading", text: "A Vision for Africa’s Future" },
+    { type: "paragraph", text: "Sampson’s ultimate vision is an Africa where education opens doors rather than reinforces barriers; where disability does not mean exclusion; where young people have the knowledge, skills and opportunities to shape their destinies; and where communities are empowered to participate in their own development." },
+    { type: "paragraph", text: "For him, leadership is ultimately measured not by titles, recognition or personal accomplishments, but by the lives strengthened, barriers removed, opportunities created and positive changes sustained." },
+    { type: "paragraph", text: "His journey and work through EdBridge Africa reflect a commitment to a simple but powerful principle: every individual deserves the opportunity to realize their potential, and no community should be left behind in the pursuit of progress." },
+    { type: "emphasis", text: "“Let our measure of success not be how much we accumulate, but how many lives we uplift, how many barriers we dismantle and how many opportunities we create for those who need them most.”" },
   ],
 };
 

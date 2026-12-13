@@ -35,7 +35,7 @@ const contentEntries: SearchEntry[] = [
   {
     href: founderHref,
     title: founderProfile.heading,
-    summary: "How Sampson Kuzorli's own years out of school led to EdBridge Africa.",
+    summary: "Sampson Kuzorli, founder of EdBridge Africa, and the vision behind his work.",
     group: "About us",
     body: founderText(founderProfile.blocks),
   },

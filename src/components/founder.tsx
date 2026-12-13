@@ -30,13 +30,21 @@ export function FounderIdentity({ children }: { children?: React.ReactNode }) {
 }
 
 export function FounderBlocks({ blocks }: { blocks: FounderBlock[] }) {
-  return blocks.map((block) =>
-    block.type === "emphasis" ? (
-      <PullQuote key={block.text}>
-        <p>{block.text}</p>
-      </PullQuote>
-    ) : (
-      <p key={block.text}>{block.text}</p>
-    ),
-  );
+  return blocks.map((block) => {
+    if (block.type === "emphasis") {
+      return (
+        <PullQuote key={block.text}>
+          <p>{block.text}</p>
+        </PullQuote>
+      );
+    }
+    if (block.type === "heading") {
+      return (
+        <h3 key={block.text} className="mt-12 text-2xl tracking-[-0.02em]">
+          {block.text}
+        </h3>
+      );
+    }
+    return <p key={block.text}>{block.text}</p>;
+  });
 }

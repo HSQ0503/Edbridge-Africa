@@ -7,7 +7,7 @@ import { DraftNotice } from "@/components/notice";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { SceneSplit } from "@/components/scene-split";
-import { founderMessageHref, founderProfile } from "@/content/founder";
+import { founder, founderMessageHref, founderProfile } from "@/content/founder";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -71,10 +71,19 @@ export default function AboutPage() {
 
       <Section id="founder" tone="sand" title={founderProfile.heading}>
         <div className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
-          <FounderIdentity />
+          <FounderIdentity>
+            <p className="mt-6 max-w-xs text-lg leading-snug text-muted">{founderProfile.tagline}</p>
+          </FounderIdentity>
           <div>
             <div className="prose">
               <FounderBlocks blocks={founderProfile.blocks} />
+              <p className="mt-10 font-medium">
+                {founder.name}
+                <br />
+                Founder
+                <br />
+                EdBridge Africa
+              </p>
             </div>
             <ButtonLink href={founderMessageHref} className="mt-8">
               Read our founder&apos;s full message
