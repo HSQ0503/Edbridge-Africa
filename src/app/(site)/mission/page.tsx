@@ -108,8 +108,12 @@ export default function MissionPage() {
           <Statement label="Our mission" headline="Bridging the gap between children and opportunity.">
             <p>
               EdBridge Africa is committed to breaking financial, social and educational barriers that prevent
-              vulnerable and underserved children and young people in Ghana from accessing quality education and
+              vulnerable and underserved children and young people across Africa from accessing quality education and
               achieving their full potential.
+            </p>
+            <p>
+              EdBridge Africa has a continental mission and an Africa-wide vision, with Ghana as our initial
+              operational base.
             </p>
             <p>
               We create opportunities through educational support, access to essential learning resources, mentorship,

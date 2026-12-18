@@ -27,7 +27,7 @@ export default async function CareersPage() {
       <PageHeader
         eyebrow="Get involved"
         title="Careers and job opportunities"
-        intro="Join a team working to widen access to education for children and young people across Ghana."
+        intro="Join a team working to widen access to education for children and young people across Africa, starting in Ghana."
       />
 
       <Section id="vacancies" title="Current vacancies">

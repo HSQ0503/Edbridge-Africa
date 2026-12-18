@@ -16,7 +16,7 @@ export const programs: Program[] = [
     summary:
       "Supporting school enrolment, educational sponsorship, scholarships, school retention and inclusive educational opportunities for vulnerable children.",
     intro:
-      "Many children in Ghana miss school because of fees, the cost of uniforms and books, distance, disability or family pressures. We work with families and schools to identify these children, understand what they need, and provide practical support so they can enrol, return and stay in school.",
+      "Many children in Ghana and across Africa miss school because of fees, the cost of uniforms and books, distance, disability or family pressures. We work with families and schools to identify these children, understand what they need, and provide practical support so they can enrol, return and stay in school.",
     activities: [
       "Identifying out-of-school children and young people with communities and schools",
       "Assessing each child's education needs and the barriers they face",

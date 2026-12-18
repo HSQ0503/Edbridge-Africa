@@ -62,9 +62,9 @@ export type Campaign = {
 
 export const campaignsIntro = {
   tagline:
-    "Bridging the Education Gap for Vulnerable Children, Young People, and Individuals with Disabilities in Ghana.",
+    "Bridging the Education Gap for Vulnerable Children, Young People, and Individuals with Disabilities across Africa.",
   paragraphs: [
-    "EdBridge Africa is committed to expanding access to education, promoting disability inclusion, empowering young people, and strengthening communities across Ghana.",
+    "EdBridge Africa is committed to expanding access to education, promoting disability inclusion, empowering young people, and strengthening communities across Africa, with Ghana as our initial operational base.",
     "Through our campaigns and initiatives, we seek to address educational inequalities, remove barriers to opportunity, promote digital inclusion, and support individuals and communities facing social and economic challenges.",
     "Our work recognizes that education and opportunity should be accessible to everyone, regardless of age, disability, or socioeconomic circumstances.",
     "We invite individuals, corporate institutions, foundations, universities, technology companies, nonprofit organizations, and international development partners to join us in creating meaningful and sustainable change.",
@@ -337,7 +337,7 @@ const backToSchool: Campaign = {
         {
           type: "text",
           paragraphs: [
-            "Access to education remains a challenge for many vulnerable children and young people in Ghana. For some families, the cost of school uniforms, footwear, books, stationery, school bags, and other essential learning materials creates significant barriers to education.",
+            "Access to education remains a challenge for many vulnerable children and young people in Ghana and across Africa. For some families, the cost of school uniforms, footwear, books, stationery, school bags, and other essential learning materials creates significant barriers to education.",
             "Through this campaign, EdBridge Africa seeks to support children from economically disadvantaged households by providing essential educational materials that enable them to enrol in school, return to school, and participate meaningfully in learning.",
           ],
         },
@@ -452,7 +452,7 @@ const everyAbility: Campaign = {
             "Every child, young person, and individual with a disability deserves the opportunity to learn, participate, develop their abilities, and pursue their aspirations.",
             "However, individuals with disabilities may encounter significant barriers to education, mobility, healthcare-related support, and community participation. These barriers can include limited access to mobility aids, assistive devices, accessible learning materials, inclusive educational environments, and appropriate support services.",
             "EdBridge Africa believes that disability should never be a reason for exclusion, discrimination, or the denial of opportunities.",
-            "Through this campaign, we aim to mobilize resources, partnerships, and community support to improve accessibility, independence, dignity, educational participation, and social inclusion for children, young people, and individuals with disabilities in Ghana.",
+            "Through this campaign, we aim to mobilize resources, partnerships, and community support to improve accessibility, independence, dignity, educational participation, and social inclusion for children, young people, and individuals with disabilities across Africa, starting in Ghana.",
           ],
         },
       ],
@@ -625,7 +625,7 @@ const oneChildOneDigitalOpportunity: Campaign = {
           type: "text",
           paragraphs: [
             "Technology has become an essential part of modern education, employment, communication, innovation, and economic development.",
-            "However, many children and young people in underserved communities across Ghana have limited access to computers, internet connectivity, digital learning resources, and practical technology training.",
+            "However, many children and young people in underserved communities in Ghana and across Africa have limited access to computers, internet connectivity, digital learning resources, and practical technology training.",
             "This digital divide creates unequal opportunities for children and young people to acquire the skills needed to participate in an increasingly technology-driven world.",
             "EdBridge Africa believes that every child and young person deserves an opportunity to explore technology, develop digital skills, and become an active participant in the digital economy.",
             "We also recognize the importance of accessible technology in empowering individuals with disabilities.",
@@ -804,7 +804,7 @@ const equip: Campaign = {
       term: "Campaign Theme",
       text: "Equipping an Emerging Organization to Expand Educational Access, Inclusion and Opportunity.",
     },
-    { term: "Geographical Focus", text: "Ghana" },
+    { term: "Geographical Focus", text: "Ghana (our initial operational base)" },
     {
       term: "Campaign Category",
       text: "Institutional Capacity Development, Technology Acquisition and Organizational Infrastructure",
@@ -821,7 +821,7 @@ const equip: Campaign = {
           paragraphs: [
             "Equip EdBridge Africa is an organizational capacity-building and resource mobilization initiative designed to strengthen the technological, administrative, operational and programme-delivery capabilities of EdBridge Africa.",
             "The initiative seeks to mobilize financial contributions, technology equipment, office furniture, professional services and institutional partnerships from corporations, technology companies, foundations, philanthropic organizations, development partners, diaspora communities and individuals.",
-            "As an emerging nonprofit organization committed to bridging the education gap for vulnerable children, young people and individuals with disabilities in Ghana, EdBridge Africa recognizes that achieving its mission requires adequate resources, appropriate technology, functional office facilities and sustainable institutional infrastructure.",
+            "As an emerging nonprofit organization committed to bridging the education gap for vulnerable children, young people and individuals with disabilities across Africa, EdBridge Africa recognizes that achieving its mission requires adequate resources, appropriate technology, functional office facilities and sustainable institutional infrastructure.",
             "Through this initiative, the organization seeks to establish the essential foundation required to coordinate its programmes, manage its operations, strengthen partnerships, document its impact and expand its services.",
             "The campaign will be implemented progressively, beginning with essential technology and office equipment acquisition, followed by operational expansion and, ultimately, the development of a permanent organizational headquarters.",
           ],
@@ -1218,7 +1218,7 @@ const equip: Campaign = {
             {
               type: "text",
               paragraphs: [
-                "To establish an accessible, professionally equipped and sustainable headquarters that strengthens EdBridge Africa's institutional presence and supports its mission across Ghana.",
+                "To establish an accessible, professionally equipped and sustainable headquarters that strengthens EdBridge Africa's institutional presence and supports its mission across Africa.",
                 "The headquarters project will be developed progressively as the organization grows and secures the necessary land, partnerships, technical expertise and financial resources.",
               ],
             },
@@ -1417,7 +1417,7 @@ const equip: Campaign = {
       "Every meaningful intervention requires the right resources, appropriate infrastructure and committed partnerships.",
       "We invite corporations, technology companies, foundations, development partners, philanthropic institutions, diaspora communities and individuals to join us in strengthening EdBridge Africa.",
       "Your contribution, whether through equipment donations, financial support, technical expertise or institutional partnerships, will help build the capacity required to advance educational access, inclusion and opportunity.",
-      "Together, we can build a stronger organization, support more communities and create lasting opportunities for vulnerable children, young people and individuals with disabilities in Ghana.",
+      "Together, we can build a stronger organization, support more communities and create lasting opportunities for vulnerable children, young people and individuals with disabilities in Ghana and across Africa.",
     ],
     slogan: "Equip EdBridge Africa. Strengthen Our Capacity. Expand Our Impact.",
   },

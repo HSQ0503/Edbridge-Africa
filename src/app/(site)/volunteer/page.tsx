@@ -27,7 +27,7 @@ export default function VolunteerPage() {
       <PageHeader
         eyebrow="Get involved"
         title="Volunteer with us"
-        intro="Share your time and skills to help children and young people learn, grow and stay in school. Volunteers from Ghana and abroad are welcome."
+        intro="Share your time and skills to help children and young people learn, grow and stay in school. Volunteers from Ghana, across Africa and around the world are welcome."
       />
 
       <Section id="before-you-apply" tone="sand" title="Before you apply">

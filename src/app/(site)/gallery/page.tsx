@@ -8,7 +8,7 @@ import { Section } from "@/components/section";
 
 export const metadata: Metadata = {
   title: "Photo gallery",
-  description: "Photos of EdBridge Africa's activities, projects and impact in Ghana.",
+  description: "Photos of EdBridge Africa's activities, projects and impact.",
 };
 
 export default async function GalleryPage() {

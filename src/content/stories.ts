@@ -203,7 +203,7 @@ export const stories: Story[] = [
       {
         heading: "Be Part of Another Child's Story",
         paragraphs: [
-          "John's story represents the reason EdBridge Africa is committed to expanding access to quality and inclusive education for vulnerable children and young people across Ghana.",
+          "John's story represents the reason EdBridge Africa is committed to expanding access to quality and inclusive education for vulnerable children and young people across Africa.",
           "There are many other children facing similar barriers: children who want to learn but lack school fees, uniforms, books, shoes, and other basic educational necessities.",
           "Together, we can help change their stories.",
           "Your support can help another child return to school, remain in education, and pursue a brighter future.",

@@ -6,7 +6,7 @@ export const site = {
   name: "EdBridge Africa",
   tagline: "Bridging Barriers, Empowering Futures",
   description:
-    "EdBridge Africa is a nonprofit organisation committed to bridging educational inequalities and expanding opportunities for vulnerable and underserved children and young people in Ghana.",
+    "EdBridge Africa is a nonprofit organisation rooted in Ghana and guided by a continental vision, committed to bridging educational inequalities and expanding opportunities for vulnerable and underserved children and young people across Africa.",
   // Assumed domain until EdBridge confirms (PLAN.md §19).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://edbridgeafrica.org",
   paystackDonateUrl: process.env.NEXT_PUBLIC_PAYSTACK_DONATE_URL,

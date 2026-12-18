@@ -11,7 +11,8 @@ import { founder, founderMessageHref, founderProfile } from "@/content/founder";
 
 export const metadata: Metadata = {
   title: "About us",
-  description: "Who EdBridge Africa is, who we serve and how we work with communities across Ghana.",
+  description:
+    "Who EdBridge Africa is, who we serve and how we work: rooted in Ghana, guided by a continental vision and committed to expanding opportunities across Africa.",
 };
 
 const groupsWeServe = [
@@ -40,7 +41,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About us"
         title="Bridging barriers, empowering futures"
-        intro="EdBridge Africa is a nonprofit organisation committed to bridging educational inequalities and expanding opportunities for vulnerable and underserved children and young people in Ghana."
+        intro="EdBridge Africa is a nonprofit organisation rooted in Ghana and guided by a continental vision, committed to bridging educational inequalities and expanding opportunities for vulnerable and underserved children and young people across Africa."
       />
 
       <Section id="who-we-are" title="Who we are">
@@ -111,8 +112,12 @@ export default function AboutPage() {
       <Section id="where-we-work" tone="sand" title="Where we work">
         <div className="max-w-3xl space-y-6">
           <p>
-            We work with communities, schools and local partners in [regions and districts to be confirmed]. A map of
-            the communities we serve will be added here.
+            Ghana is our initial operational base. We work with communities, schools and local partners in [regions and
+            districts to be confirmed]. A map of the communities we serve will be added here.
+          </p>
+          <p>
+            From this starting point, we are committed to advancing educational access, equity, inclusion, empowerment
+            and opportunities across the African continent.
           </p>
           <DraftNotice>
             <p>EdBridge Africa to confirm the regions and districts where programs currently operate.</p>

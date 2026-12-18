@@ -53,7 +53,7 @@ export default async function HomePage() {
             </h1>
             <p className="mt-5 max-w-xl text-xl text-muted">
               EdBridge Africa is committed to bridging educational gaps and creating inclusive opportunities for
-              vulnerable children and young people across Ghana. We believe that every individual, regardless of
+              vulnerable children and young people across Africa. We believe that every individual, regardless of
               disability, background, financial circumstances or personal challenges, deserves equal access to quality
               education, opportunities for growth and the chance to reach their full potential.
             </p>
@@ -95,8 +95,12 @@ export default async function HomePage() {
           <div>
             <p className="text-xl">
               EdBridge Africa is committed to breaking financial, social and educational barriers that prevent
-              vulnerable and underserved children and young people in Ghana from accessing quality education and
+              vulnerable and underserved children and young people across Africa from accessing quality education and
               achieving their full potential.
+            </p>
+            <p className="mt-4 text-lg">
+              Ghana is our starting point, not the geographical boundary of our ambition. We are committed to
+              transforming education and expanding opportunities across Africa.
             </p>
             <p className="mt-4 text-lg text-muted">
               We create opportunities through educational support, access to essential learning resources, mentorship,

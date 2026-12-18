@@ -41,7 +41,7 @@ export default function PartnershipsPage() {
       <PageHeader
         eyebrow="Get involved"
         title="Corporate and institutional partnerships"
-        intro="Partner with us to widen access to education and opportunity for children and young people in Ghana."
+        intro="Partner with us to widen access to education and opportunity for children and young people in Ghana and across Africa."
       />
 
       <Section id="ways-to-partner" title="Ways to partner">

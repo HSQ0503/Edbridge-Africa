@@ -6,7 +6,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/about",
     title: "About us",
-    summary: "Who EdBridge Africa is, who we serve and how we work with communities across Ghana.",
+    summary: "Who EdBridge Africa is, who we serve and how we work: rooted in Ghana, guided by a continental vision and committed to expanding opportunities across Africa.",
     group: "About us",
     keywords: "who we are who we serve where we work approach regions governance accountability nonprofit ngo charity organisation",
   },
@@ -55,7 +55,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/campaigns",
     title: "Campaigns & Initiatives",
-    summary: "Bridging the Education Gap for Vulnerable Children, Young People, and Individuals with Disabilities in Ghana.",
+    summary: "Bridging the Education Gap for Vulnerable Children, Young People, and Individuals with Disabilities across Africa.",
     group: "Campaigns & initiatives",
     keywords: "appeals fundraising",
   },
@@ -69,7 +69,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/gallery",
     title: "Photo gallery",
-    summary: "Photos of EdBridge Africa's activities, projects and impact in Ghana.",
+    summary: "Photos of EdBridge Africa's activities, projects and impact.",
     group: "Projects & impact",
     keywords: "pictures images",
   },
@@ -83,7 +83,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/volunteer",
     title: "Volunteer with us",
-    summary: "Share your time and skills to help children and young people learn, grow and stay in school. Volunteers from Ghana and abroad are welcome.",
+    summary: "Share your time and skills to help children and young people learn, grow and stay in school. Volunteers from Ghana, across Africa and around the world are welcome.",
     group: "Get involved",
     keywords: "volunteering registration tutor mentor trainer internship community",
   },

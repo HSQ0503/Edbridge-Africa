@@ -51,7 +51,7 @@ export default async function StoryPage({ params }: PageProps<"/impact/stories/[
             </Fragment>
           ))}
           <p className="font-medium">
-            EdBridge Africa, Bridging the Education Gap for Vulnerable Children and Young People in Ghana.
+            EdBridge Africa, Bridging the Education Gap for Vulnerable Children and Young People across Africa.
           </p>
         </div>
 
