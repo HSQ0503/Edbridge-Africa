@@ -17,6 +17,9 @@ export function CampaignCard({
 }) {
   const titleId = `${campaign.slug}-title`;
   const href = campaignHref(campaign.slug);
+  // The featured card sits straight under the page's h1, with no section heading above it, so its title is an h2.
+  // The tracking class keeps it looking like the h3 it was (h2 is tracked tighter in globals.css).
+  const Title = featured ? "h2" : "h3";
   return (
     <article
       aria-labelledby={titleId}
@@ -31,11 +34,14 @@ export function CampaignCard({
       </div>
       <div className={`flex flex-1 flex-col ${featured ? "p-6 sm:p-10" : "p-6 sm:p-8"}`}>
         <Tag>{campaignLabel(campaign)}</Tag>
-        <h3 id={titleId} className={`mt-4 ${featured ? "text-3xl sm:text-4xl" : "text-2xl sm:text-3xl"}`}>
+        <Title
+          id={titleId}
+          className={`mt-4 ${featured ? "text-3xl tracking-[-0.015em] sm:text-4xl" : "text-2xl sm:text-3xl"}`}
+        >
           <Link href={href} className="no-underline hover:underline">
             {campaign.title}
           </Link>
-        </h3>
+        </Title>
         <p className="mt-3 text-lg font-medium text-brand">{campaign.tagline}</p>
         <p className={`mt-3 flex-1 text-muted ${featured ? "text-lg" : "text-base"}`}>{campaign.summary}</p>
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
