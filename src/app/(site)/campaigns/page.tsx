@@ -66,9 +66,9 @@ export default function CampaignsPage() {
               Education Access and Inclusion Initiative
             </h3>
             <p className="mt-4 text-lg text-muted">
-              Across communities in Ghana, many children face similar challenges. Some have never attended school, while
-              others are forced to discontinue their education because their families cannot afford school fees,
-              uniforms, books, and other essential requirements.
+              Many children in Ghana and across Africa face similar challenges. Some have never attended school.
+              Others have to leave because their families cannot afford school fees, uniforms, books and other
+              essentials.
             </p>
             <p className="mt-4 text-lg">
               Through our Education Access and Inclusion Initiative, we are working to address these barriers by helping

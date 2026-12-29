@@ -1,6 +1,6 @@
 import type { SceneName } from "@/components/kente-scene/scenes";
 
-// Campaigns and initiatives, word for word from EdBridge's documents: "Campaigns & Initiatives" and "Equip EdBridge
+// Campaigns and initiatives, adapted from EdBridge's documents: "Campaigns & Initiatives" and "Equip EdBridge
 // Africa" (sent 27 November 2026) and the Young People's Empowerment and Leadership Initiative (emailed the same week).
 // The documents' instructions to the web developer are followed here, not published.
 
@@ -804,7 +804,7 @@ const equip: Campaign = {
       term: "Campaign Theme",
       text: "Equipping an Emerging Organization to Expand Educational Access, Inclusion and Opportunity.",
     },
-    { term: "Geographical Focus", text: "Ghana (our initial operational base)" },
+    { term: "Geographical Focus", text: "Ghana is our initial operational base. Our vision extends across Africa." },
     {
       term: "Campaign Category",
       text: "Institutional Capacity Development, Technology Acquisition and Organizational Infrastructure",

@@ -10,7 +10,7 @@ import { ContactForm } from "./contact-form";
 
 export const metadata: Metadata = {
   title: "Contact us",
-  description: "How to contact EdBridge Africa by phone, WhatsApp, email or in person.",
+  description: "Email EdBridge Africa or use our contact form to send a message.",
 };
 
 export default async function ContactPage() {
@@ -19,15 +19,15 @@ export default async function ContactPage() {
     { icon: Phone, label: "Phone", value: contact.phone, kind: "phone" as const },
     { icon: MessageCircle, label: "WhatsApp", value: contact.whatsapp, kind: "whatsapp" as const },
     { icon: Mail, label: "Email", value: contact.email, kind: "email" as const },
-    { icon: MapPin, label: "Office", value: [contact.address, contact.ghanaPostGps].filter(Boolean).join(" · ") },
+    { icon: MapPin, label: "Office", value: [contact.address, contact.ghanaPostGps].filter(isConfirmed).join(" · ") },
     { icon: Clock, label: "Office hours", value: contact.hours },
-  ].filter((detail) => detail.value);
+  ].filter((detail) => isConfirmed(detail.value));
   return (
     <>
       <PageHeader
         eyebrow="Contact"
         title="Contact us"
-        intro="Call, message or write to us — or use the form below. We are happy to help in the way that works best for you."
+        intro="Email us or use the form below. We’re happy to help."
       />
 
       <Section id="contact">
@@ -55,8 +55,8 @@ export default async function ContactPage() {
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h2 className="text-xl">Visiting our office</h2>
               <p className="mt-2 text-base text-muted">
-                [Step-free access, accessible toilet and parking details to be confirmed.] If you need an interpreter,
-                including Ghanaian Sign Language, or any other support to meet us, let us know in advance.
+                Please contact us before your visit to ask about step-free access, accessible toilets or parking.
+                Let us know if you need a Ghanaian Sign Language interpreter, another interpreter or any other support.
               </p>
             </div>
           </div>

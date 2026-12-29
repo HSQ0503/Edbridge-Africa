@@ -3,16 +3,16 @@ import Link from "next/link";
 import { Arrow } from "@/components/arrow";
 import { ButtonLink } from "@/components/button-link";
 import { FounderBlocks, FounderIdentity } from "@/components/founder";
-import { DraftNotice } from "@/components/notice";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { SceneSplit } from "@/components/scene-split";
 import { founder, founderMessageHref, founderProfile } from "@/content/founder";
+import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "About us",
   description:
-    "Who EdBridge Africa is, who we serve and how we work: rooted in Ghana, guided by a continental vision and committed to expanding opportunities across Africa.",
+    "Learn about our work in Ghana, the people we serve and our vision for education across Africa.",
 };
 
 const groupsWeServe = [
@@ -41,7 +41,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About us"
         title="Bridging barriers, empowering futures"
-        intro="EdBridge Africa is a nonprofit organisation rooted in Ghana and guided by a continental vision, committed to bridging educational inequalities and expanding opportunities for vulnerable and underserved children and young people across Africa."
+        intro={site.description}
       />
 
       <Section id="who-we-are" title="Who we are">
@@ -53,7 +53,7 @@ export default function AboutPage() {
               geographical location.
             </p>
             <p>
-              Our work focuses on improving access to quality and inclusive education, strengthening learning outcomes,
+              Our work focuses on improving access to high-quality, inclusive education, strengthening learning outcomes,
               promoting digital and technological literacy, developing practical and entrepreneurial skills, and
               empowering young people and communities. Through educational support, community engagement, strategic
               partnerships and sustainable development initiatives, we address the barriers that keep children and young
@@ -112,16 +112,13 @@ export default function AboutPage() {
       <Section id="where-we-work" tone="sand" title="Where we work">
         <div className="max-w-3xl space-y-6">
           <p>
-            Ghana is our initial operational base. We work with communities, schools and local partners in [regions and
-            districts to be confirmed]. A map of the communities we serve will be added here.
+            Ghana is our initial operational base. Here, we work with communities, schools and local partners to
+            help children and young people access education.
           </p>
           <p>
-            From this starting point, we are committed to advancing educational access, equity, inclusion, empowerment
-            and opportunities across the African continent.
+            Our vision extends across Africa. We want children and young people throughout the continent to have
+            equal opportunities to learn and take part in their communities.
           </p>
-          <DraftNotice>
-            <p>EdBridge Africa to confirm the regions and districts where programs currently operate.</p>
-          </DraftNotice>
         </div>
       </Section>
 

@@ -1,4 +1,4 @@
-// The FAQ page, word for word from Sampson Kuzorli's document "EdBridge Africa 75 FAQs" (emailed 10 December 2026).
+// The FAQ page, adapted from Sampson Kuzorli's document "EdBridge Africa 75 FAQs" (emailed 10 December 2026).
 // It numbers its 12 categories and its 75 questions separately, both from 1. The page shows only the question
 // numbers, and they make each question's link: /faq#faq-12 opens his question 12.
 
@@ -10,7 +10,7 @@ export type FaqCategory = { id: string; title: string; questions: FaqQuestion[] 
 export const faqPage = {
   title: "Frequently Asked Questions",
   tagline: "Bridging Educational Gaps. Creating Opportunities. Transforming Lives Across Africa.",
-  intro: "Welcome to the EdBridge Africa Frequently Asked Questions page. This document provides information about our mission, programs, intended beneficiaries, opportunities for support, and ways individuals and institutions may engage with our work. It is intended to help beneficiaries, parents and guardians, donors, volunteers, partners, and members of the public understand the organization and its aspirations.",
+  intro: "Find answers about our mission, programs and the people we aim to serve. Learn how to apply for support, volunteer, donate or partner with EdBridge Africa.",
 };
 
 export const faqCategories: FaqCategory[] = [
@@ -46,7 +46,7 @@ export const faqCategories: FaqCategory[] = [
       {
         number: 6,
         question: "Where does EdBridge Africa operate?",
-        answer: "EdBridge Africa has an Africa-wide mission and seeks to work with underserved communities across the continent. Our programs and activities will be developed through local partnerships, community engagement, and available resources.",
+        answer: "Ghana is our initial operational base. Our vision is to work with underserved communities across Africa. We will develop our programs with local partners and communities as resources allow.",
       },
       {
         number: 7,
@@ -128,7 +128,7 @@ export const faqCategories: FaqCategory[] = [
       {
         number: 18,
         question: "How can a child or young person register for assistance?",
-        answer: "Interested applicants, parents, guardians, or authorized representatives will be able to submit applications through the official EdBridge Africa website or designated registration channels when applications are open.",
+        answer: "When applications are open, applicants, parents, guardians or authorised representatives can use the Apply for support form on this website or another designated registration channel.",
       },
       {
         number: 19,
@@ -255,7 +255,7 @@ export const faqCategories: FaqCategory[] = [
       {
         number: 41,
         question: "How can I apply to volunteer?",
-        answer: "Interested individuals will be able to submit applications through the official volunteer application channel when opportunities are announced.",
+        answer: "Use the form on our Volunteer page to tell us about your skills and experience.",
       },
     ],
   },
@@ -322,7 +322,7 @@ export const faqCategories: FaqCategory[] = [
       {
         number: 52,
         question: "Can I report misconduct or make a complaint?",
-        answer: "Yes. EdBridge Africa intends to maintain appropriate channels through which beneficiaries, parents, staff, volunteers, partners, and members of the public can raise concerns or report misconduct.",
+        answer: "Yes. Beneficiaries, parents, staff, volunteers, partners and members of the public can use the Report a concern form on this website to raise concerns or report misconduct.",
       },
     ],
   },
@@ -364,7 +364,7 @@ export const faqCategories: FaqCategory[] = [
       {
         number: 58,
         question: "How can I contact EdBridge Africa?",
-        answer: "Visitors can contact the organization through the official contact details published on its website.",
+        answer: "You can email us at the address in the footer of every page or use the form on the Contact page.",
       },
       {
         number: 59,
@@ -390,7 +390,7 @@ export const faqCategories: FaqCategory[] = [
   },
   {
     id: "frequently-asked-questions-for-donors-and-international-supporters",
-    title: "Frequently Asked Questions for Donors and International Supporters",
+    title: "Donors and International Supporters",
     questions: [
       {
         number: 63,

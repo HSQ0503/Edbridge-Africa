@@ -94,19 +94,18 @@ export default async function HomePage() {
           </div>
           <div>
             <p className="text-xl">
-              EdBridge Africa is committed to breaking financial, social and educational barriers that prevent
+              EdBridge Africa is committed to breaking down the financial, social and educational barriers that prevent
               vulnerable and underserved children and young people across Africa from accessing quality education and
               achieving their full potential.
             </p>
             <p className="mt-4 text-lg">
-              Ghana is our starting point, not the geographical boundary of our ambition. We are committed to
-              transforming education and expanding opportunities across Africa.
+              Ghana is our initial operational base. Our vision is to transform education and expand opportunities
+              across Africa.
             </p>
             <p className="mt-4 text-lg text-muted">
-              We create opportunities through educational support, access to essential learning resources, mentorship,
-              digital skills development, vocational training, personal development and inclusive community
-              initiatives — so that children and young people who face educational disadvantages are not left behind,
-              but receive the support, encouragement, resources and opportunities they need to thrive and succeed.
+              We help children and young people get the learning materials, mentoring and encouragement they need.
+              Our work also includes digital skills training, vocational training, personal development and inclusive
+              community initiatives.
             </p>
             <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
               <TextLink href="/about">About EdBridge Africa</TextLink>

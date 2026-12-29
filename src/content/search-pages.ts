@@ -6,7 +6,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/about",
     title: "About us",
-    summary: "Who EdBridge Africa is, who we serve and how we work: rooted in Ghana, guided by a continental vision and committed to expanding opportunities across Africa.",
+    summary: "Learn about our work in Ghana, the people we serve and our vision for education across Africa.",
     group: "About us",
     keywords: "who we are who we serve where we work approach regions governance accountability nonprofit ngo charity organisation",
   },
@@ -132,7 +132,7 @@ export const searchPages: SearchEntry[] = [
   {
     href: "/contact",
     title: "Contact us",
-    summary: "How to contact EdBridge Africa by phone, WhatsApp, email or in person.",
+    summary: "Email EdBridge Africa or use our contact form to send a message.",
     group: "Help & policies",
     keywords: "address office location telephone call message enquiry visit",
   },

@@ -1,4 +1,4 @@
-// Beneficiary stories, word for word from EdBridge's documents (emailed 20 November 2026).
+// Beneficiary stories, adapted from EdBridge's documents (emailed 20 November 2026).
 // EdBridge's rule for stories: first names or pseudonyms only, never where a child lives or goes to school.
 
 type StoryPart = { heading?: string; paragraphs?: string[]; list?: string[]; after?: string[] };
@@ -48,7 +48,7 @@ export const stories: Story[] = [
           "But for Elikplim, these things mean so much more.",
           "They represent a beginning he had waited ten years to experience.",
           "For the first time, he now has the opportunity to put on a school uniform, carry his learning materials, meet teachers and classmates, and become part of a school community.",
-          "Think about what that means for a child who has never attended school since birth.",
+          "Think about what that means for a child who has never attended school.",
           "The excitement of learning something new, the experience of making friends, the joy of writing his first words, and the possibility of discovering what he wants to become someday are now within his reach.",
           "We may not know everything Elikplim will achieve in the years ahead, but we know that he now has an opportunity he did not have before.",
           "And sometimes, that first opportunity makes all the difference.",
@@ -57,7 +57,7 @@ export const stories: Story[] = [
       {
         heading: "His Story Reminds Us Why We Do What We Do",
         paragraphs: [
-          "Elikplim's experience is not just about one child receiving school materials. It reflects a much bigger challenge facing children in many communities across Ghana.",
+          "Elikplim's experience is not just about one child receiving school materials. It reflects a much bigger challenge facing children in Ghana and across Africa.",
           "There are children who have never stepped into a classroom. There are others who start school but are forced to drop out because their families cannot afford school fees, uniforms, books, and other basic necessities.",
           "Some children spend years away from education, not because they do not want to learn, but because the opportunity is simply beyond their reach.",
           "At EdBridge Africa, we believe that no child should be forgotten or left behind because of their family's financial circumstances.",
@@ -83,7 +83,7 @@ export const stories: Story[] = [
     slug: "kofi",
     name: "Kofi",
     title: "A Mother's Search for a Better Life, A Child's Second Chance: Kofi's Journey Back to Education",
-    summary: "After a year away from school, 13-year-old Kofi is back in the classroom, and happy to be there.",
+    summary: "After a year away from school, 13-year-old Kofi is back in the classroom and happy to be there.",
     parts: [
       {
         paragraphs: [
@@ -141,7 +141,7 @@ export const stories: Story[] = [
         paragraphs: [
           "At EdBridge Africa, we understand that education is not simply about enrolling children in school. It is about ensuring that they have the support and resources needed to remain in school, participate in learning, and progress academically.",
           "Kofi's experience reminds us why identifying out-of-school children and supporting those whose education has been interrupted is so important.",
-          "Across communities in Ghana, many children face similar challenges. Some have never attended school, while others are forced to discontinue their education because their families cannot afford school fees, uniforms, books, and other essential requirements.",
+          "Many children in Ghana and across Africa face similar challenges. Some have never attended school. Others have to leave because their families cannot afford school fees, uniforms, books and other essentials.",
           "Through our Education Access and Inclusion Initiative, we are working to address these barriers by helping vulnerable children access education and giving them opportunities to continue learning.",
         ],
       },
@@ -203,7 +203,7 @@ export const stories: Story[] = [
       {
         heading: "Be Part of Another Child's Story",
         paragraphs: [
-          "John's story represents the reason EdBridge Africa is committed to expanding access to quality and inclusive education for vulnerable children and young people across Africa.",
+          "John's story shows why EdBridge Africa is committed to expanding access to high-quality, inclusive education for vulnerable children and young people across Africa.",
           "There are many other children facing similar barriers: children who want to learn but lack school fees, uniforms, books, shoes, and other basic educational necessities.",
           "Together, we can help change their stories.",
           "Your support can help another child return to school, remain in education, and pursue a brighter future.",

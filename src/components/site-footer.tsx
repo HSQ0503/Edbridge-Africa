@@ -10,7 +10,7 @@ import { WovenBand } from "./woven";
 
 export async function SiteFooter() {
   const contact = await getSiteSettings();
-  // Placeholders stay on the contact page as a reminder, but aren't repeated on every page.
+  // Only show confirmed details, as on the Contact page.
   const details = [
     { icon: Mail, value: contact.email, href: isConfirmed(contact.email) ? contactHref("email", contact.email) : null },
     { icon: Phone, value: contact.phone, href: isConfirmed(contact.phone) ? contactHref("phone", contact.phone) : null },

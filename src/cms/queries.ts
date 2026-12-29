@@ -1,6 +1,8 @@
 import config from "@payload-config";
 import { cacheLife, cacheTag } from "next/cache";
 import { getPayload } from "payload";
+import { site } from "@/content/site";
+import { isConfirmed } from "@/lib/contact";
 import type { Job, Media, News, Person } from "./payload-types";
 import { cmsTag } from "./revalidate";
 import { hasWebConsent } from "./workflow";
@@ -149,5 +151,7 @@ export async function getSiteSettings() {
   "use cache";
   cacheTag(cmsTag("settings"));
   cacheLife("max");
-  return (await cms()).findGlobal({ slug: "site-settings", depth: 0 });
+  const settings = await (await cms()).findGlobal({ slug: "site-settings", depth: 0 });
+  // Use the confirmed public address until an editor replaces the CMS placeholder.
+  return { ...settings, email: isConfirmed(settings.email) ? settings.email : site.email };
 }
